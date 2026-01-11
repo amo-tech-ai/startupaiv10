@@ -4,6 +4,8 @@ import { Home } from './pages/Home';
 import { Wizard } from './pages/Wizard';
 import { Dashboard } from './pages/Dashboard';
 import { CRM } from './pages/CRM';
+import { Investors } from './pages/Investors';
+import { Projects } from './pages/Projects';
 import { AppLayout } from './components/AppLayout';
 import { AppState } from './types';
 
@@ -45,6 +47,8 @@ const App: React.FC = () => {
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="wizard" element={<Wizard />} />
           <Route path="crm" element={<CRM />} />
+          <Route path="investors" element={<Investors />} />
+          <Route path="projects" element={<Projects />} />
           <Route path="documents" element={<Documents />} />
           <Route path="settings" element={<Settings />} />
         </Route>

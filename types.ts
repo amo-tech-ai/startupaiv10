@@ -25,13 +25,12 @@ export interface AppState {
 }
 
 export enum WizardStep {
-  PROFILE = 1,
-  READINESS = 2,
-  LEAN_CANVAS = 3,
-  STRATEGY = 4,
-  PITCH_DECK = 5,
-  ROADMAP = 6,
-  CRM = 7
+  CONTEXT = 1,
+  ANALYSIS = 2,
+  BUSINESS = 3,
+  TRACTION = 4,
+  FUNDING = 5,
+  REVIEW = 6
 }
 
 export interface ChatMessage {
